@@ -1,0 +1,38 @@
+:root {
+  --primary: #2563eb;
+  --secondary: #10b981;
+  --danger: #ef4444;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.screen {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: var(--space-4);
+}
+
+.button {
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  padding: var(--space-2) var(--space-3);
+  margin-right: var(--space-2);
+  display: inline-block;
+}
+
+.button.ghost {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
