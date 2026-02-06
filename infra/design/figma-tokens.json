@@ -1,0 +1,32 @@
+{
+  "color": {
+    "primary": "#2563EB",
+    "secondary": "#10B981",
+    "danger": "#EF4444",
+    "neutral": {
+      "50": "#F8FAFC",
+      "100": "#F1F5F9",
+      "300": "#CBD5E1",
+      "600": "#475569",
+      "900": "#0F172A"
+    }
+  },
+  "spacing": [4, 8, 16, 24, 32],
+  "typography": {
+    "fontFamily": "Inter",
+    "h1": { "size": 40 },
+    "h2": { "size": 32 },
+    "h3": { "size": 24 },
+    "body": { "size": 16 },
+    "caption": { "size": 12 }
+  },
+  "components": [
+    "Button", "Input", "Select", "DateTimePicker", "FileUpload", "Modal", "SideDrawer", "Table", "Card", "Badge", "Toast", "Avatar", "MapContainer", "Timeline", "QRScanner", "SignaturePad"
+  ],
+  "sampleScreens": {
+    "public": "Hero with tracking input and pricing cards",
+    "customer": "Booking form + active shipment timeline",
+    "admin": "Dispatch board with status columns",
+    "rider": "Assigned jobs with POD action"
+  }
+}
